@@ -29,17 +29,20 @@ _1. Tecnología y Dispositivos_
 * Sensores ambientales: Componentes que miden variables como temperatura, humedad, luz y calidad del suelo.
 * Automatización agrícola: Uso de tecnología para optimizar procesos en la producción agrícola sin intervención manual.
 * Agricultura inteligente: Aplicación de tecnologías avanzadas para mejorar la eficiencia y sostenibilidad del cultivo.
+
 _2. Condiciones y Factores de Cultivo_ 
 * Monitoreo ambiental: Supervisión de las condiciones climáticas y del suelo para optimizar el crecimiento de las plantas.
 * Condiciones del entorno: Factores físicos y climáticos que afectan el desarrollo de los cultivos.
 * Factores de riesgo agrícola: Elementos como plagas, sequías o cambios bruscos de temperatura que pueden afectar la producción.
 * Avisos y alarmas: Notificaciones que alertan al agricultor sobre posibles riesgos en el cultivo.
 * Visualización de datos: Representación gráfica de la información recopilada para facilitar la toma de decisiones.
-__3. Agricultura y Producción_
+
+_3. Agricultura y Producción_
 * Optimización de cultivos: Uso de tecnología y análisis de datos para mejorar el rendimiento agrícola.
 * Mejora de la producción: Implementación de estrategias para aumentar la cantidad y calidad de la cosecha.
 * Recomendaciones agrícolas: Consejos basados en datos para mejorar las prácticas de cultivo.
 * Control de condiciones agrícolas: Regulación de factores ambientales para garantizar el crecimiento óptimo de las plantas.
+
 _4. Sostenibilidad e Innovación_
 * Desarrollo sostenible: Uso de recursos de manera eficiente para satisfacer las necesidades actuales sin comprometer el futuro.
 * ODS 9 (Industria, Innovación e Infraestructura): Objetivo de Desarrollo Sostenible que promueve la modernización y eficiencia en la industria y la agricultura.
