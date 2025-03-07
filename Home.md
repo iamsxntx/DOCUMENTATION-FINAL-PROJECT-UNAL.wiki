@@ -51,3 +51,15 @@ _4. Sostenibilidad e Innovación_
 
 ***
 
+**POSTER**
+
+![Poster](https://github.com/user-attachments/assets/852c343e-9b7f-440d-8ee3-5a276f2f7ec0)
+
+***
+
+**RESULTADO FINAL**
+
+***
+
+**VIDEO PRESENTACION**
+
