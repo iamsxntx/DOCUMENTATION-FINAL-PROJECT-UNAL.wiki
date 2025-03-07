@@ -33,10 +33,20 @@ _Semana 1:_
 
 _Semana 2:_
 
+* Conseguir los materiales necesarios e indispensables para el proyecto, bajo la supervisión del profesor de taller de electrónica.
+
 _Semana 3:_
+
+* Comenzar a armar el prototipo basado en los conceptos e ideas propias, y bajo la guía del profesor de taller de electrónica.
 
 _Semana 4:_
 
+* Continuar armando y mejorando los detalles del prototipo.
+
 _Semana 5:_
 
+* Realizar pruebas generales de funcionamiento, y efectuar correcciones y ajustes necesarios.
+
 _Semana 6:_
+
+* Presentación del producto final.
